@@ -5,9 +5,9 @@ This repository contains the project details and related information.
 
 Reference
 
-For more information, refer to the following conversation:
+For more information, refer to the following ChatGPT conversation:
 
-View Project Discussion on ChatGPT
+🔗 View Project Discussion
 
 Description
 
